@@ -16,11 +16,11 @@ class WebmanifestPageExtension extends Extension
         Requirements::insertHeadTags('<link rel="manifest" href="/site.webmanifest">');
 
         if ($this->webmanifest_theme_color()) {
-            Requirements::insertHeadTags('<meta name="theme-color" content="' . $this->webmanifest_theme_color() . '">');
+            Requirements::insertHeadTags('<meta name="theme-color" content="' . self::webmanifest_theme_color() . '">');
         }
     }
 
-    public function webmanifest_theme_color()
+    public static function webmanifest_theme_color()
     {
         $theme_color = '';
 

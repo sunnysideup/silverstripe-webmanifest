@@ -9,6 +9,6 @@ class LeftAndMainManifestExtension extends Extension
 {
     public function onBeforeInit()
     {
-        Requirements::insertHeadTags('<link rel="manifest" href="/site.webmanifest">');
+        Requirements::insertHeadTags('<link rel="manifest" href="/site.webmanifest" fetchpriority="low">');
     }
 }

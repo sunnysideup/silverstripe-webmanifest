@@ -22,7 +22,7 @@ class WebmanifestSiteConfigExtension extends DataExtension
         foreach ($manifestFields as $field) {
             if ($field['ConfigValue'] == 'SiteConfig') {
                 $SiteConfigField = $field['SiteConfigField'];
-                $db[$SiteConfigField] = 'Varchar(255)';
+                $db[$SiteConfigField] = 'Varchar(132)';
             }
         }
 
